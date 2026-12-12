@@ -18,7 +18,7 @@ import {
 } from "lucide-react";
 
 // base url for the go backend, falls back to localhost if env var is missing
-const API_URL = import.meta.env.VITE_API_URL || "http://localhost:8080/api";
+const API_URL = import.meta.env.VITE_API_URL || "http://localhost:8080/api/v1";
 
 export default function AdminDashboard() {
   // tracks which tab is currently visible, either business accounts or rfqs

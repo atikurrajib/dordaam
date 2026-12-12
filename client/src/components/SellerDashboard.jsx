@@ -15,7 +15,7 @@ import {
   TrendingDown,
 } from "lucide-react";
 
-const API_URL = import.meta.env.VITE_API_URL || "http://localhost:8080/api";
+const API_URL = import.meta.env.VITE_API_URL || "http://localhost:8080/api/v1";
 
 export default function SellerDashboard({ user }) {
   const [openRfqs, setOpenRfqs] = useState([]);
@@ -169,7 +169,9 @@ export default function SellerDashboard({ user }) {
           onClick={fetchMarketplace}
           className="self-start sm:self-center inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white border border-gray-200 hover:border-rose-200 text-gray-700 hover:text-rose-600 text-xs font-bold shadow-2xs transition cursor-pointer"
         >
-          <RefreshCw className={`w-3.5 h-3.5 ${loading ? "animate-spin" : ""}`} />
+          <RefreshCw
+            className={`w-3.5 h-3.5 ${loading ? "animate-spin" : ""}`}
+          />
           Refresh Requests
         </button>
       </div>
@@ -247,7 +249,9 @@ export default function SellerDashboard({ user }) {
                       <span>•</span>
                       <span>
                         Deadline:{" "}
-                        <strong className="text-gray-800">{rfq.deadline}</strong>
+                        <strong className="text-gray-800">
+                          {rfq.deadline}
+                        </strong>
                       </span>
                       <span>•</span>
                       <span>
